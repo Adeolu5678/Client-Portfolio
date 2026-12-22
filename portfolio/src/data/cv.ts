@@ -128,8 +128,9 @@ export const personal: Personal = {
   organisation: "Nigerian Baptist Convention",
   email: "abiolaadeoye50@gmail.com",
   orcid: "0009-0008-5921-8270",
-  googleScholar: "",
-  researchGate: "",
+  googleScholar: "https://scholar.google.com/citations?user=3I6X_PsAAAAJ",
+  researchGate:
+    "https://www.researchgate.net/scientific-contributions/Mary-Abiola-Adeoye-2308306844",
   linkedin: "",
   academia: "",
   cvUrl: "/cv",
@@ -379,6 +380,7 @@ export const publications: Publications = {
       journal: "Journal of Nigerian Association of Pastoral Counsellors",
       details:
         "Department of Religious and Intercultural Studies, Lead City University, Ibadan. Print 2971-5199, Online 2971-5202, Volume 4",
+      doi: "https://doi.org/10.5281/zenodo.14787102",
       month: "January 2025",
     },
     {
@@ -404,7 +406,8 @@ export const publications: Publications = {
       year: 2025,
       title:
         "Enhancing Teacher Supervision for Professional Growth in Public Secondary Schools in Oyo State, Nigeria",
-      journal: "International Journal of Educational Research and Development",
+      journal: "International Journal of Educational Management",
+      details: "23(1), 1–8",
     },
     {
       authors: "Isa, Peter G., Adeoye, Mary Abiola & Afolaranmi, Adebayo Ola",

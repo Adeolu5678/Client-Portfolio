@@ -53,7 +53,11 @@ export default function RootLayout({
       propertyID: "ORCID",
       value: "0009-0008-5921-8270",
     },
-    sameAs: ["https://orcid.org/0009-0008-5921-8270"],
+    sameAs: [
+      "https://orcid.org/0009-0008-5921-8270",
+      "https://scholar.google.com/citations?user=3I6X_PsAAAAJ",
+      "https://www.researchgate.net/scientific-contributions/Mary-Abiola-Adeoye-2308306844",
+    ],
   };
 
   return (

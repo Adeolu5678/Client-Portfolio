@@ -43,6 +43,22 @@ export default function Footer() {
                   {personal.orcid}
                 </a>
               </div>
+              {personal.googleScholar && (
+                <div className={styles.orcidRow}>
+                  <span className={styles.orcidLabel}>Scholar</span>
+                  <a href={personal.googleScholar} target="_blank" rel="noopener noreferrer" className={styles.orcidLink}>
+                    Google Scholar ↗
+                  </a>
+                </div>
+              )}
+              {personal.researchGate && (
+                <div className={styles.orcidRow}>
+                  <span className={styles.orcidLabel}>Research</span>
+                  <a href={personal.researchGate} target="_blank" rel="noopener noreferrer" className={styles.orcidLink}>
+                    ResearchGate ↗
+                  </a>
+                </div>
+              )}
             </div>
 
             {/* Navigation */}

@@ -115,15 +115,35 @@ export default function Hero() {
             data-hero
             style={{ opacity: 0, transform: "translateY(16px)", transition: "all 0.9s cubic-bezier(0.16,1,0.3,1)" }}
           >
-            <span className={styles.orcidLabel}>ORCID iD</span>
+            <span className={styles.orcidLabel}>Academic Profiles</span>
             <a
               href={`https://orcid.org/${personal.orcid}`}
               target="_blank"
               rel="noopener noreferrer"
               className={styles.orcidVal}
             >
-              {personal.orcid}
+              ORCID: {personal.orcid}
             </a>
+            {personal.googleScholar && (
+              <a
+                href={personal.googleScholar}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.orcidVal}
+              >
+                Google Scholar ↗
+              </a>
+            )}
+            {personal.researchGate && (
+              <a
+                href={personal.researchGate}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.orcidVal}
+              >
+                ResearchGate ↗
+              </a>
+            )}
           </div>
         </div>
       </div>
