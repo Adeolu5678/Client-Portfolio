@@ -152,7 +152,7 @@ export default function Publications() {
                 <div className={styles.pubContent}>
                   <h3 className={styles.pubTitle}>{c.title}</h3>
                   <p className={styles.pubJournal}>
-                    In <em>{c.book}</em>. {c.editor}. {c.location}: {c.publisher}
+                    In <em>{c.book}</em>.{c.editor ? ` ${c.editor}.` : ""} {c.location}: {c.publisher}
                   </p>
                 </div>
               </article>

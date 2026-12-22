@@ -326,3 +326,24 @@
   .thesisItem { grid-template-columns: 80px 1fr; gap: 20px; }
   .thesisYear { font-size: 1.2rem; }
 }
+
+@media (max-width: 640px) {
+  .tabNav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    overflow-x: visible;
+    border-bottom: none;
+    gap: 8px;
+  }
+  .tabBtn {
+    justify-content: space-between;
+    padding: 10px 12px;
+    border: 1px solid var(--border-soft);
+    border-radius: 6px;
+    margin-bottom: 0;
+  }
+  .tabActive {
+    border-color: var(--gold) !important;
+    background: var(--gold-glow);
+  }
+}

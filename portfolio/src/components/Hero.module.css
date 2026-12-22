@@ -110,22 +110,23 @@
 
 .actions {
   display: flex;
-  gap: 16px;
+  gap: 12px;
   flex-wrap: wrap;
   margin-top: 8px;
 }
 
 .btnPrimary {
   font-family: var(--font-sans);
-  font-size: 0.8rem;
+  font-size: 0.76rem;
   font-weight: 500;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.09em;
   text-transform: uppercase;
   color: var(--ink);
   background: var(--gold);
-  padding: 14px 32px;
+  padding: 13px 22px;
   border-radius: var(--radius);
   text-decoration: none;
+  white-space: nowrap;
   transition: all 0.3s var(--ease-out-expo);
 }
 .btnPrimary:hover {
@@ -136,15 +137,16 @@
 
 .btnGhost {
   font-family: var(--font-sans);
-  font-size: 0.8rem;
+  font-size: 0.76rem;
   font-weight: 400;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.09em;
   text-transform: uppercase;
   color: var(--parchment-dim);
   border: 1px solid var(--border);
-  padding: 14px 32px;
+  padding: 13px 22px;
   border-radius: var(--radius);
   text-decoration: none;
+  white-space: nowrap;
   transition: all 0.3s var(--ease-out-expo);
 }
 .btnGhost:hover {

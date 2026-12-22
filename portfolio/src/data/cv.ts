@@ -205,19 +205,19 @@ export const experience: ExperienceItem[] = [
   },
   {
     role: "Pastor of Youth/Teenagers",
-    organisation: "First Baptist Church, Bosso Road, Minna, Niger-State",
+    organisation: "First Baptist Church, Bosso Road, Minna, Niger State",
     period: "2009–2013",
     current: false,
   },
   {
     role: "Chaplain, Niger Baptist Schools",
-    organisation: "Bosso-Road, Minna, Niger-State",
+    organisation: "Bosso Road, Minna, Niger State",
     period: "2006–2009",
     current: false,
   },
   {
     role: "Head of Department",
-    organisation: "Niger Baptist Schools, Minna, Niger-State",
+    organisation: "Niger Baptist Schools, Minna, Niger State",
     period: "2005–2006",
     current: false,
   },
@@ -549,7 +549,8 @@ export const peerReview: PeerReviewItem[] = [
   {
     title:
       "The Digital Peacebuilder's Dilemma: Exploring Opportunities, Challenges and Future Directions",
-    journal: "The Religious and Digital Peacebuilder (Volume One)",
+    journal:
+      "The Religious and Digital Peacebuilder: A Book of Readings in Honour of Adebayo Ola Afolaranmi, PhD (Volume One)",
   },
   {
     title:
@@ -610,12 +611,12 @@ export const awards: AwardItem[] = [
   },
   {
     title: "Outstanding Mother of the Year",
-    body: "Baptist Student Fellowship, First Baptist Church, Bosso-Road, Minna",
+    body: "Baptist Student Fellowship, First Baptist Church, Bosso Road, Minna",
     year: 2012,
   },
   {
     title: "Excellent Award",
-    body: "Youth Fellowship, First Baptist Church, Bosso-Road, Minna",
+    body: "Youth Fellowship, First Baptist Church, Bosso Road, Minna",
     year: 2011,
   },
 ];
@@ -637,7 +638,7 @@ export const professionalCerts: ProfCert[] = [
 
 export const referees: Referee[] = [
   {
-    name: "Rev. Dr Mrs Foluke Bosede Ola",
+    name: "Rev. Dr. Mrs. Foluke Bosede Ola",
     title: "Director, Christian Education Department",
     organisation: "Nigerian Baptist Convention",
     address: "Baptist Building, Oke-Bola, Ibadan, Oyo State, Nigeria",
