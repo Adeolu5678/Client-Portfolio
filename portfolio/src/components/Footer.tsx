@@ -53,6 +53,11 @@ export default function Footer() {
                   {href.replace("#", "").replace("-", " ").replace(/\b\w/g, (c) => c.toUpperCase())}
                 </a>
               ))}
+              {personal.cvUrl && (
+                <a href={personal.cvUrl} className={styles.footerLink}>
+                  Curriculum Vitae (PDF)
+                </a>
+              )}
             </div>
 
             {/* Referees */}

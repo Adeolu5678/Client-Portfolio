@@ -8,6 +8,7 @@ const links = [
   { label: "Peer Review", href: "#peer-review" },
   { label: "Experience", href: "#experience" },
   { label: "Education", href: "#education" },
+  { label: "CV", href: "/cv" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -43,7 +44,7 @@ export default function Nav() {
     <nav className={`${styles.nav} ${scrolled ? styles.scrolled : ""}`}>
       <div className={styles.inner}>
         <a href="#hero" className={styles.logo}>
-          <span className={styles.logoName}>M. A. Adeoye</span>
+          <span className={styles.logoName}>Mary Abiola Adeoye</span>
           <span className={styles.logoTitle}>PhD · Religious Ethics</span>
         </a>
 

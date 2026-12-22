@@ -9,6 +9,12 @@ export interface Personal {
   organisation: string;
   email: string;
   orcid: string;
+  googleScholar?: string;
+  researchGate?: string;
+  linkedin?: string;
+  academia?: string;
+  cvUrl?: string;
+  cvPdfUrl?: string;
   phone: string[];
   address: string;
   origin: string;
@@ -122,6 +128,12 @@ export const personal: Personal = {
   organisation: "Nigerian Baptist Convention",
   email: "abiolaadeoye50@gmail.com",
   orcid: "0009-0008-5921-8270",
+  googleScholar: "",
+  researchGate: "",
+  linkedin: "",
+  academia: "",
+  cvUrl: "/cv",
+  cvPdfUrl: "/Dr Mary Abiola Adeoye Academic CV.pdf",
   phone: ["+234 806 526 7938", "+234 815 999 1912"],
   address: "Baptist Building, Oke-Bola, PMB 5113, Ibadan, Nigeria",
   origin: "Ibadan, Oyo State, Nigeria",
@@ -170,6 +182,13 @@ export const education: EducationItem[] = [
 ];
 
 export const experience: ExperienceItem[] = [
+  {
+    role: "Adjunct Lecturer",
+    organisation:
+      "Freedom University & Theological Seminary (FUTS), Saki Campus, Oyo State, Nigeria",
+    period: "Present",
+    current: true,
+  },
   {
     role: "National Coordinator, Literacy Education Division",
     division: "Christian Education Department",
@@ -238,7 +257,7 @@ export const publications: Publications = {
       author: "Adeoye, Mary Abiola",
       year: 2009,
       title:
-        'The Effectiveness of "T-Group Counseling Technique on the Attitude of Female Secondary School Students Towards Pre-marital Sex and Abortion',
+        "Effects of Group Counselling Techniques on the Attitude of Female Secondary School Students Toward Premarital Sex and Abortion",
       type: "Master of Theology",
       institution:
         "The Nigerian Baptist Theological Seminary, Ogbomoso, Oyo State",
@@ -306,7 +325,27 @@ export const publications: Publications = {
   ],
   chapters: [
     {
-      author: "Adeoye, Mary A.",
+      author: "Adeoye, Mary Abiola",
+      year: 2026,
+      title:
+        "The Role of Women in Religious Leadership: A Comparative Study of Christianity, Islam, and African Traditional Religion in Nigeria",
+      book: "Zenodo (5 May 2026)",
+      editor: "",
+      publisher: "Zenodo",
+      location: "Online",
+    },
+    {
+      author: "Adeoye, Mary Abiola",
+      year: 2025,
+      title:
+        "The Digital Peacebuilder's Dilemma: Exploring Opportunities, Challenges and Future Directions",
+      book: "The Religious and Digital Peacebuilder: A Book of Readings in Honour of Adebayo Ola Afolaranmi, PhD (Volume One), AFBOR Chapter Three, pp. 15–19",
+      editor: "Adebayo Ola Afolaranmi",
+      publisher: "Amazon. November 2025 (DOI: https://doi.org/10.5281/zenodo.17615454)",
+      location: "Online",
+    },
+    {
+      author: "Adeoye, Mary Abiola",
       year: 2014,
       title:
         "The Postmodern Pastor's Responsibilities to Teenagers in the Church",
@@ -318,15 +357,19 @@ export const publications: Publications = {
   ],
   journals: [
     {
+      authors: "Isa, Peter Gerson, Adeoye, Mary Abiola, Afolaranmi, Adebayo Ola, et al.",
+      year: 2026,
+      title:
+        "An Investigation on the Effects of Cohabitation and Students Academic Performance Among the Post-Secondary School Students in Kaltungo, Gombe State, Nigeria",
+      journal: "International Journal of Educational Research and Library Science",
+      month: "March 2026",
+    },
+    {
       authors: "Adeoye, Mary Abiola",
       year: 2025,
       title:
-        "The Digital Peacebuilder's Dilemma: Exploring Opportunities, Challenges and Future Directions",
-      journal:
-        "The Religious and Digital Peacebuilder: A Book of Readings in Honour of Adebayo Ola Afolaranmi, PhD (Volume One)",
-      details: "AFBOR Chapter Three, pp. 15–19. Amazon.",
-      doi: "https://doi.org/10.5281/zenodo.17615454",
-      month: "November 2025",
+        "A Theological and Ethical Examination of the Tension Between Christian Moral Values and African Cultural Identity in Contemporary Nigerian Society",
+      journal: "Wukari International Studies Journal",
     },
     {
       authors: "Adeoye, Mary Abiola",
@@ -339,7 +382,7 @@ export const publications: Publications = {
       month: "January 2025",
     },
     {
-      authors: "Ojo, S.O., Adeoye, M.A., & Afolaranmi, A.O.",
+      authors: "Ojo, S.O., Adeoye, Mary Abiola, & Afolaranmi, A.O.",
       year: 2025,
       title:
         "Ecclesiastical Leadership in the Digital Age: Leveraging Technology for Ministry and Entrepreneurial Success",
@@ -495,7 +538,7 @@ export const peerReview: PeerReviewItem[] = [
   {
     title:
       "Single-Parent Households and Academic Achievement Implications for Counselling",
-    journal: "International Journal of Religious Peacebuilding",
+    journal: "International Journal of Religions and Peacebuilding",
   },
   {
     title:
@@ -546,11 +589,6 @@ export const peerReview: PeerReviewItem[] = [
       "The Impact of Faith on Sustainable Living Practices: A Call for Integrated Pastoral Counselling and Action in Nigeria",
     journal:
       "The Pastoral Counsellors: Journal of Nigerian Association of Pastoral Counsellors",
-  },
-  {
-    title:
-      "Single-Parent Households and Academic Achievement Implication for Counselling",
-    journal: "International Journal of Religions and Peacebuilding",
   },
   {
     title:

@@ -25,8 +25,45 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: "Dr. Mary Abiola Adeoye",
+    alternateName: "Mary Abiola Adeoye",
+    jobTitle: [
+      "Adjunct Lecturer",
+      "National Coordinator, Literacy Education Division",
+    ],
+    affiliation: [
+      {
+        "@type": "CollegeOrUniversity",
+        name: "Freedom University & Theological Seminary (FUTS), Saki Campus, Oyo State, Nigeria",
+      },
+      {
+        "@type": "Organization",
+        name: "Christian Education Department, Nigerian Baptist Convention Headquarters",
+      },
+    ],
+    alumniOf: {
+      "@type": "CollegeOrUniversity",
+      name: "Crowther Graduate Theological Seminary",
+    },
+    identifier: {
+      "@type": "PropertyValue",
+      propertyID: "ORCID",
+      value: "0009-0008-5921-8270",
+    },
+    sameAs: ["https://orcid.org/0009-0008-5921-8270"],
+  };
+
   return (
     <html lang="en">
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+      </head>
       <body>{children}</body>
     </html>
   );

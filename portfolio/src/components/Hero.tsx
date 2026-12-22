@@ -69,6 +69,9 @@ export default function Hero() {
             style={{ opacity: 0, transform: "translateY(20px)", transition: "all 0.9s cubic-bezier(0.16,1,0.3,1)" }}
           >
             <a href="#publications" className={styles.btnPrimary}>Explore Research</a>
+            {personal.cvUrl && (
+              <a href={personal.cvUrl} className={styles.btnGhost}>View / Download CV</a>
+            )}
             <a href={`mailto:${personal.email}`} className={styles.btnGhost}>Get in Touch</a>
           </div>
         </div>
